@@ -52,6 +52,9 @@ android {
 dependencies {
 
     implementation(libs.androidx.core.ktx)
+
+    implementation(project(":presentation"))
+    implementation(project(":data"))
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
