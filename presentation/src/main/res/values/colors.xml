@@ -7,4 +7,16 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!--Text-->
+
+    <color name="text_black_50">#80000000</color>
+    <color name="text_black">#FF000000</color>
+
+    <!--Button-->
+    
+    <color name="text_button_pink_red">#C12350</color>
+    <color name="button_background_pink_red">#C12350</color>
+    <color name="button_background_black_8">#14000000</color>
+
 </resources>

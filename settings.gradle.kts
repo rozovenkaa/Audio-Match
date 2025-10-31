@@ -21,6 +21,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "AudioMatch"
 include(":app")
-include(":domain")
 include(":data")
 include(":presentation")
+include(":domain")

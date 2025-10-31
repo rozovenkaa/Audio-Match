@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AudioMatch</string>
+    <string name="title_empty_contacts">No saved contacts</string>
+    <string name="open_button_dating">Open dating</string>
+    <string name="dating_toolbar_title">Dating</string>
+    <string name="сhange_avatar_button">Change avatar</string>
+    <string name="сhange_name_button">Change name</string>
+    <string name="delete_button">Delete</string>
+    <string name="bottom_sheet_enter_name">Enter name</string>
+    <string name="bottom_sheet_input">Enter..</string>
+    <string name="button_cancel">Cansel</string>
+    <string name="button_save">Save</string>
+    <string name="name_changed_success">Name chanded: %s</string>
+    <string name="enter_name_error">Enter name</string>
+</resources>
